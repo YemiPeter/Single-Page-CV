@@ -11,7 +11,7 @@ This project is my personal developer CV — designed to showcase my skills, pro
 It’s fully hosted on **GitHub Pages** and serves as my **online resume and portfolio**.
 
 You can check it out live here:  
-👉 **[My CV (Live Demo)](https://yemipeter.github.io/My_CV/)**
+👉 **[My CV (Live Demo)](https://roadmap.sh/projects/single-page-cv)**
 
 ---
 
